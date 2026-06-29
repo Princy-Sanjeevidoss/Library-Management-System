@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<ArrayOfBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Book>
+    <BookId>101</BookId>
+    <Title>The C# Programming Yellow Book</Title>
+    <Author>Rob Miles</Author>
+    <Category>Programming</Category>
+    <Priority>High</Priority>
+    <IsAvailable>false</IsAvailable>
+  </Book>
+  <Book>
+    <BookId>102</BookId>
+    <Title>Clean Code</Title>
+    <Author>Robert C. Martin</Author>
+    <Category>Programming</Category>
+    <Priority>High</Priority>
+    <IsAvailable>true</IsAvailable>
+  </Book>
+  <Book>
+    <BookId>103</BookId>
+    <Title>The Hobbit</Title>
+    <Author>J.R.R. Tolkien</Author>
+    <Category>Fiction</Category>
+    <Priority>Medium</Priority>
+    <IsAvailable>true</IsAvailable>
+  </Book>
+</ArrayOfBook>

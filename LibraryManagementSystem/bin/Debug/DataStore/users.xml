@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<ArrayOfUser xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <User>
+    <UserId>1</UserId>
+    <Name>System Admin</Name>
+    <Email>admin@library.com</Email>
+    <Password>admin</Password>
+    <Role>Admin</Role>
+  </User>
+  <User>
+    <UserId>2</UserId>
+    <Name>John Doe</Name>
+    <Email>john@user.com</Email>
+    <Password>user</Password>
+    <Role>User</Role>
+  </User>
+  <User>
+    <UserId>3</UserId>
+    <Name>Princy</Name>
+    <Email>sweety.princy17@gmail.com</Email>
+    <Password>princy</Password>
+    <Role>user</Role>
+  </User>
+  <User>
+    <UserId>4</UserId>
+    <Name>Sanjeevi</Name>
+    <Email>princysanjeevidoss@gmail.com</Email>
+    <Password>sanjeevi</Password>
+    <Role>user</Role>
+  </User>
+  <User>
+    <UserId>2</UserId>
+    <Name>Princy</Name>
+    <Email>princy.175s@gmail.com</Email>
+    <Password>sanjeevi</Password>
+    <Role>user</Role>
+  </User>
+</ArrayOfUser>
