@@ -50,39 +50,6 @@ Automatic Data Saving
 Persistent Local Storage
 
 
-🏗 Project Structure
-LibraryManagementSystem
-│
-├── Data
-│   └── LibraryDatabase.cs
-│
-├── Interfaces
-│   ├── IAuthenticationService.cs
-│   ├── IBookService.cs
-│   ├── IBorrowService.cs
-│   ├── IUserService.cs
-│   └── IEmailService.cs
-│
-├── Models
-│   ├── User.cs
-│   ├── Admin.cs
-│   ├── Book.cs
-│   ├── BorrowRecord.cs
-│   └── Waitlist.cs
-│
-├── Services
-│   ├── AuthenticationService.cs
-│   ├── BookService.cs
-│   ├── BorrowService.cs
-│   ├── UserService.cs
-│   └── EmailService.cs
-│
-├── Utilities
-│   └── ConsoleHelper.cs
-│
-├── Program.cs
-└── App.config
-
 
 💻 Technologies Used
 C#
